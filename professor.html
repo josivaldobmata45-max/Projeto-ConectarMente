@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Área do Professor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="professor-bg">
+
+    <div class="card professor-card">
+        <h2>Área do Professor</h2>
+        <p class="subtitle">Crie uma atividade e gere um PIN.</p>
+
+        <div class="row">
+            <div>
+                <label>Ano (1º ao 5º)</label>
+                <select>
+                    <option>1º Ano</option>
+                    <option>2º Ano</option>
+                    <option>3º Ano</option>
+                    <option>4º Ano</option>
+                    <option>5º Ano</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Tipo</label>
+                <select>
+                    <option>Memória</option>
+                    <option>Quiz</option>
+                    <option>Palavras</option>
+                </select>
+            </div>
+        </div>
+
+        <label>Título da atividade</label>
+        <input type="text" placeholder="Ex: Jogo da Memória - Vogais">
+
+        <button class="primary">Gerar PIN</button>
+
+        <div class="actions">
+            <button class="secondary">Copiar PIN</button>
+            <button class="secondary danger">Apagar todas atividades</button>
+            <a href="index.html">Voltar</a>
+        </div>
+
+        <div class="pin-box">
+            <strong>PIN gerado:</strong>
+            <p>----</p>
+        </div>
+    </div>
+
+</body>
+</html>

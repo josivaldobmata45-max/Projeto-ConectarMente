@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f4f7;
+}
+
+.professor-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #a7dedb;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.professor-card {
+    width: 500px;
+}
+
+.logo {
+    margin-bottom: 15px;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+h1 span {
+    color: #4aa3df;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #4aa3df;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.primary {
+    margin-top: 10px;
+}
+
+.secondary {
+    background: #ccc;
+    color: black;
+    margin-top: 8px;
+}
+
+.danger {
+    background: #e57373;
+    color: white;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row div {
+    flex: 1;
+    text-align: left;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.actions {
+    margin-top: 10px;
+}
+
+.actions a {
+    display: block;
+    margin-top: 10px;
+    color: #4aa3df;
+    text-decoration: none;
+}
+
+.pin-box {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f4f4f4;
+    border-radius: 6px;
+}
